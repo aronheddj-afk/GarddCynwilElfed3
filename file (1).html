@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Gardd Cynwil Elfed</title>
+  <link href="[fonts.googleapis.com](https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap)" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:"Poppins",sans-serif;line-height:1.6;background:#f7f6f2;color:#333;transition:background .4s,color .4s;}
+    header{background:#45643b;color:#fff;padding:1rem 0;position:fixed;top:0;width:100%;z-index:100;box-shadow:0 3px 8px rgba(0,0,0,.15);}
+    nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:0 2rem;}
+    .logo{font-weight:700;font-size:1.5rem;}
+    .lang-toggle{background:#9dc89f;border:none;color:#243219;padding:.5rem 1rem;border-radius:5px;cursor:pointer;font-weight:600;}
+    ul.nav-links{list-style:none;display:flex;gap:2rem;}
+    ul.nav-links a{color:white;text-decoration:none;font-weight:500;transition:opacity .3s;}
+    ul.nav-links a:hover{opacity:.8;}
+    .hero{padding:140px 2rem 100px;text-align:center;color:white;background:linear-gradient(rgba(69,100,59,.7),rgba(69,100,59,.7)),url('[images.unsplash.com](https://images.unsplash.com/photo-1603036012845-e43b02f64497?auto=format&fit=crop&w=1900&q=80)')center/cover no-repeat;}
+    .hero h1{font-size:3.2rem;margin-bottom:1rem;}
+    .hero p{font-size:1.2rem;max-width:700px;margin:auto;}
+    section{padding:80px 2rem;max-width:1200px;margin:auto;}
+    h2.section-title{text-align:center;font-size:2.4rem;margin-bottom:50px;color:#45643b;}
+    .about,.services,.events,.community,.contact,.gallery{margin-top:40px;}
+    .about-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;align-items:center;}
+    .photo-box{height:250px;background:linear-gradient(135deg,#b0c7a8,#dee5cd);border-radius:12px;}
+    .about p{font-size:1.1rem;}
+    .service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;}
+    .card{background:#fff;border-radius:10px;box-shadow:0 4px 15px rgba(0,0,0,.1);padding:2rem;text-align:center;transition:transform .3s;}
+    .card:hover{transform:translateY(-6px);}
+    .card h3{color:#6e9851;margin-bottom:1rem;}
+    .events-grid,.community-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;}
+    .event,.community-feature{padding:1.5rem;background:#fff;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.1);}
+    .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1rem;}
+    .gallery-item{height:180px;border-radius:10px;background:linear-gradient(135deg,#9fbf7d,#d8e2b8);}
+    .contact{background:#e7eadf;border-radius:10px;}
+    .contact-info{text-align:center;}
+    .contact-info p{margin-bottom:.5rem;}
+    footer{background:#243219;color:#ccd5b7;text-align:center;padding:1.5rem;font-size:.9rem;}
+    @media(max-width:768px){.hero h1{font-size:2rem;}}
+    .cy,.en{display:none;}
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">Gardd Cynwil Elfed</div>
+      <ul class="nav-links">
+        <li><a href="#about" data-en="About" data-cy="Amdanom Ni">About</a></li>
+        <li><a href="#services" data-en="What We Do" data-cy="Beth Ydyn Ni’n Wneud">Services</a></li>
+        <li><a href="#events" data-en="Events" data-cy="Digwyddiadau">Events</a></li>
+        <li><a href="#community" data-en="Community" data-cy="Cymuned">Community</a></li>
+        <li><a href="#contact" data-en="Contact" data-cy="Cysylltu">Contact</a></li>
+      </ul>
+      <button class="lang-toggle">CY</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1 class="en">Welcome to Gardd Cynwil Elfed</h1>
+    <h1 class="cy">Croeso i Gardd Cynwil Elfed</h1>
+    <p class="en">A peaceful community garden in West Wales — celebrating nature, learning, and togetherness.</p>
+    <p class="cy">Gardd gymunedol heddychlon yng Nghaerfyrddin — dathlu natur, dysgu a chyfeillgarwch.</p>
+  </section>
+
+  <section id="about" class="about">
+    <h2 class="section-title en">About Us</h2>
+    <h2 class="section-title cy">Amdanom Ni</h2>
+    <div class="about-grid">
+      <div>
+        <p class="en">
+          Gardd Cynwil Elfed is a volunteer‑run green space in Carmarthenshire.
+          We host workshops, preserve biodiversity, and inspire sustainable gardening.
+        </p>
+        <p class="cy">
+          Mae Gardd Cynwil Elfed yn ardal werdd wedi’i rhedeg gan wirfoddolwyr yng Nghaerfyrddin.
+          Rydym yn cynnal gweithdai, yn gwarchod bioamrywiaeth a hyrwyddo garddio cynaliadwy.
+        </p>
+      </div>
+      <div class="photo-box"></div>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <h2 class="section-title en">What We Do</h2>
+    <h2 class="section-title cy">Beth Ydyn Ni’n Wneud</h2>
+    <div class="service-grid">
+      <div class="card">
+        <h3 class="en">🌿 Workshops</h3>
+        <h3 class="cy">🌿 Gweithdai</h3>
+        <p class="en">Hands‑on sessions on organic planting and sustainable design.</p>
+        <p class="cy">Sesiynau ymarferol ar blannu organig a dylunio cynaliadwy.</p>
+      </div>
+      <div class="card">
+        <h3 class="en">🐝 Wildlife Habitats</h3>
+        <h3 class="cy">🐝 Cynefin Bywyd Gwyllt</h3>
+        <p class="en">We create safe homes for bees, butterflies, and birds.</p>
+        <p class="cy">Rydym yn darparu cartrefi diogel ar gyfer gwenyn, pili‑palaod a adar.</p>
+      </div>
+      <div class="card">
+        <h3 class="en">🌻 Events & Volunteering</h3>
+        <h3 class="cy">🌻 Digwyddiadau a Gwirfoddoli</h3>
+        <p class="en">From planting days to seasonal festivals — everyone’s welcome.</p>
+        <p class="cy">O ddiwrnodau plannu i wyliau’r tymhorau — croeso i bawb.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="events" class="events">
+    <h2 class="section-title en">Upcoming Events</h2>
+    <h2 class="section-title cy">Digwyddiadau i Ddod</h2>
+    <div class="events-grid">
+      <div class="event">
+        <h3 class="en">April 14 – Spring Planting Day</h3>
+        <h3 class="cy">Ebrill 14 – Diwrnod Plannu’r Gwanwyn</h3>
+        <p class="en">Join our gardeners to prepare new seedbeds and learn tips for sowing.</p>
+        <p class="cy">Ymunwch â’n garddwyr i baratoi gwelyau newydd a dysgu awgrymiadau plannu.</p>
+      </div>
+      <div class="event">
+        <h3 class="en">May 20 – Bee Habitat Workshop</h3>
+        <h3 class="cy">Mai 20 – Gweithdy Cynefin Gwenyn</h3>
+        <p class="en">Build insect hotels and explore biodiversity in your own garden.</p>
+        <p class="cy">Adeiladwch westai i bryfaid a chanfod bioamrywiaeth yn eich gardd eich hun.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="community">
+    <h2 class="section-title en">Community & Connections</h2>
+    <h2 class="section-title cy">Cymuned a Chysylltiadau</h2>
+    <div class="community-grid">
+      <div class="community-feature">
+        <h3 class="en">💬 Discussion Board</h3>
+        <h3 class="cy">💬 Bwrdd Trafod</h3>
+        <p class="en">Share ideas, ask questions, and connect with local gardeners.</p>
+        <p class="cy">Rhannwch syniadau, gofynnwch gwestiynau a chysylltwch â garddwyr lleol.</p>
+      </div>
+      <div class="community-feature">
+        <h3 class="en">👤 Member Profiles</h3>
+        <h3 class="cy">👤 Proffiliau Aelodau</h3>
+        <p class="en">Meet others, post photos, and celebrate your garden journeys.</p>
+        <p class="cy">Dewch i adnabod eraill, rhannwch luniau, a dathlwch eich taith ardd.</p>
+      </div>
+      <div class="community-feature">
+        <h3 class="en">📰 News & Updates</h3>
+        <h3 class="cy">📰 Newyddion a Diweddariadau</h3>
+        <p class="en">Stay updated on events and seasonal tips from the team.</p>
+        <p class="cy">Cadwch i fyny â digwyddiadau a chyngor tymhorol gan y tîm.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2 class="section-title en">Photo Gallery</h2>
+    <h2 class="section-title cy">Oriel Lluniau</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item"></div>
+      <div class="gallery-item"></div>
+      <div class="gallery-item"></div>
+      <div class="gallery-item"></div>
+      <div class="gallery-item"></div>
+      <div class="gallery-item"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 class="section-title en">Contact Us</h2>
+    <h2 class="section-title cy">Cysylltu Â Ni</h2>
+    <div class="contact-info">
+      <p><strong>Email:</strong> hello@garddcynwilelfed.com</p>
+      <p><strong>Phone:</strong> 01267 000 000</p>
+      <p><strong class="en">Location:</strong> <strong class="cy">Lleoliad:</strong> Cynwyl Elfed, Carmarthenshire, SA33 6TS</p>
+    </div>
+  </section>
+
+  <footer>
+    <p class="en">© 2024 Gardd Cynwil Elfed | Built with 🌿 for the community</p>
+    <p class="cy">© 2024 Gardd Cynwil Elfed | Wedi’i greu gyda 🌿 ar gyfer y gymuned</p>
+  </footer>
+
+  <script>
+    const toggle=document.querySelector('.lang-toggle');
+    const enEls=document.querySelectorAll('.en');
+    const cyEls=document.querySelectorAll('.cy');
+    let lang='en';
+    function setLang(l){
+      lang=l;
+      if(l==='en'){enEls.forEach(e=>e.style.display='');cyEls.forEach(e=>e.style.display='none');toggle.textContent='CY';}
+      else{cyEls.forEach(e=>e.style.display='');enEls.forEach(e=>e.style.display='none');toggle.textContent='EN';}
+    }
+    toggle.addEventListener('click',()=>setLang(lang==='en'?'cy':'en'));
+    setLang('en');
+  </script>
+</body>
+</html>
